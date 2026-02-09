@@ -1,0 +1,39 @@
+import { browser } from "k6/browser";
+import { check } from "k6";
+export const options = {
+    scenarios: {
+        browser: {
+            executor: "shared-iterations",
+            vus: 10,
+            iterations: 40,
+            options: { browser: { type: "chromium" } },
+        },
+    },
+};
+export default async function () {
+    const page = await browser.newPage();
+    try {
+        // Go to login
+        await page.goto("https://pioneer.taxandrevenue.opengov.engineering/Employee/Login", { waitUntil: "networkidle" });
+        await page.waitForSelector('#employeeUsername', { timeout: 15000 });
+        // Check login page
+        const loginTitle = await page.title();
+        check(null, { "OpenGov login page loaded": () => loginTitle.includes("Login") });
+        // Fill and submit login form
+        await page.type('#employeeUsername', "amore@opengov.com");
+        await page.type('#employeePassword', "Test@123");
+        await page.click('#employeeLoginSubmit');
+        // ✅ Wait for a reliable element from the landing page
+        await page.waitForSelector('#dashboardsDropdown', { timeout: 20000 }); // or #dashboardTitle / h1 if available
+        // Now safely get landing page title
+        const homepageTitle = await page.title();
+        check(null, {
+            "OpenGov Landing Page loaded": () => homepageTitle.includes("Landing Page"),
+        });
+    }
+    finally {
+        if (!page.isClosed()) {
+            page.close();
+        }
+    }
+}

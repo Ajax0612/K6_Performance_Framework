@@ -1,0 +1,122 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {},
+        "checks": {
+                "OpenGov login page loaded": {
+                    "path": "::OpenGov login page loaded",
+                    "id": "9b284dddb7f78e9b0428792c66ef2408",
+                    "passes": 10,
+                    "fails": 0,
+                    "name": "OpenGov login page loaded"
+                },
+                "OpenGov Landing Page loaded": {
+                    "name": "OpenGov Landing Page loaded",
+                    "path": "::OpenGov Landing Page loaded",
+                    "id": "c9cc55604c446baa81f8e32d5e70887e",
+                    "passes": 10,
+                    "fails": 0
+                }
+            }
+    },
+    "metrics": {
+        "browser_web_vital_lcp": {
+            "min": 1884,
+            "med": 3422,
+            "max": 8080,
+            "p(90)": 7243.200000000001,
+            "p(95)": 7517.6,
+            "avg": 4133.4
+        },
+        "iteration_duration": {
+            "avg": 10358.68298,
+            "min": 7980.3197,
+            "med": 10392.5557,
+            "max": 13086.7996,
+            "p(90)": 12341.71696,
+            "p(95)": 12714.25828
+        },
+        "browser_http_req_duration": {
+            "med": 114.33250000000001,
+            "max": 5516.213,
+            "p(90)": 840.7835999999999,
+            "p(95)": 1863.67255,
+            "avg": 339.7546849791382,
+            "min": 0.924
+        },
+        "browser_web_vital_fid": {
+            "min": 0.20000028610229492,
+            "med": 0.34999990463256836,
+            "max": 0.6999998092651367,
+            "p(90)": 0.6099998950958252,
+            "p(95)": 0.6549998521804808,
+            "avg": 0.3900000095367432
+        },
+        "vus_max": {
+            "max": 5,
+            "value": 5,
+            "min": 5
+        },
+        "browser_data_received": {
+            "count": 131066644,
+            "rate": 5655437.234592547
+        },
+        "data_received": {
+            "count": 0,
+            "rate": 0
+        },
+        "iterations": {
+            "count": 10,
+            "rate": 0.43149325121901694
+        },
+        "browser_http_req_failed": {
+            "passes": 0,
+            "fails": 1438,
+            "value": 0
+        },
+        "browser_web_vital_ttfb": {
+            "med": 1715.75,
+            "max": 2355.7999997138977,
+            "p(90)": 2219.2599999904633,
+            "p(95)": 2247.0000001192093,
+            "avg": 1539.5722222593095,
+            "min": 790.1999998092651
+        },
+        "checks": {
+            "passes": 20,
+            "fails": 0,
+            "value": 1
+        },
+        "browser_web_vital_cls": {
+            "avg": 0.0031565572314792207,
+            "min": 0,
+            "med": 0.003954942915174696,
+            "max": 0.004601771566602918,
+            "p(90)": 0.004601771566602918,
+            "p(95)": 0.004601771566602918
+        },
+        "browser_data_sent": {
+            "count": 424733,
+            "rate": 18326.942307000674
+        },
+        "browser_web_vital_fcp": {
+            "avg": 4133.4,
+            "min": 1884,
+            "med": 3422,
+            "max": 8080,
+            "p(90)": 7243.200000000001,
+            "p(95)": 7517.6
+        },
+        "data_sent": {
+            "count": 0,
+            "rate": 0
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 5
+        }
+    }
+}
